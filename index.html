@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DevNexo | Desarrollo web y soluciones para empresas</title>
+<meta name="description" content="DevNexo diseña y desarrolla páginas web, plataformas y soluciones a la medida para empresas y organizaciones. Mira nuestros proyectos y cuéntanos el tuyo.">
+<meta name="theme-color" content="#1a1e40">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="DevNexo | Desarrollo web y soluciones para empresas">
+<meta property="og:description" content="Unimos las piezas digitales de tu empresa: páginas web, plataformas y soluciones a la medida.">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="202 126 212 236">
+    <path d="M250 283 305 314 371 276V179L305 141 214 193V297L305 350 397 297V196" fill="none" stroke="#fff" stroke-width="16"/>
+    <path d="M234 200 249 212V284L234 276Z" fill="#fff"/>
+    <path d="M306 151V219L251 184Z" fill="#2a8fa8"/><path d="M306 151 361 184 306 219Z" fill="#45d97d"/>
+    <path d="M361 184V254L306 219Z" fill="#35c274"/><path d="M361 254 306 287V219Z" fill="#23998a"/>
+    <path d="M306 287 251 254 306 219Z" fill="#1c7c8c"/><path d="M251 254V184L306 219Z" fill="#22789a"/>
+    <circle cx="392" cy="163" r="13" fill="#3ddc84"/>
+  </symbol>
+  <symbol id="flecha" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10" fill="none" stroke="currentColor" stroke-width="2.2"/></symbol>
+</svg>
+
+<canvas id="cubo" aria-hidden="true"></canvas>
+
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="DevNexo, inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span>DEVNEXO</span></a>
+  <button id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  <nav id="menu" aria-label="Principal">
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#proceso">Proceso</a>
+    <a class="boton" href="#contacto">Hablemos</a>
+  </nav>
+</header>
+
+<main id="contenido">
+  <section class="hero" id="inicio">
+    <div class="hero-texto">
+      <h1>Unimos las piezas digitales de tu empresa</h1>
+      <p>Diseñamos y desarrollamos páginas web, plataformas y soluciones a la medida para empresas y organizaciones.</p>
+      <div class="acciones">
+        <a class="boton" href="#contacto">Cuéntanos tu proyecto</a>
+        <a class="boton linea" href="#proyectos">Ver proyectos</a>
+      </div>
+    </div>
+    <div class="escena" data-stage="inicio"><svg aria-hidden="true"><use href="#logo"/></svg></div>
+  </section>
+
+  <section class="servicios" id="servicios">
+    <h2>¿Qué necesita resolver tu empresa?</h2>
+    <ul>
+      <li>
+        <h3>Que me encuentren y confíen en mí</h3>
+        <p>Una página web corporativa clara, rápida y con tu identidad, que explica lo que haces y facilita que te escriban.</p>
+        <a href="#contacto" data-necesidad="Página web">Quiero una página web</a>
+      </li>
+      <li>
+        <h3>Vender un servicio en línea</h3>
+        <p>Una plataforma con cuentas de usuario, planes, pagos y panel de seguimiento, como la que usan los estudiantes de RN USA.</p>
+        <a href="#contacto" data-necesidad="Plataforma en línea">Quiero una plataforma</a>
+      </li>
+      <li>
+        <h3>Dejar atrás los trámites en papel</h3>
+        <p>Formularios y solicitudes en línea para que tu gente haga sus gestiones sin imprimir nada, como en el Fondo de Empleados CCB.</p>
+        <a href="#contacto" data-necesidad="Trámites en línea">Quiero digitalizar procesos</a>
+      </li>
+      <li>
+        <h3>Algo que todavía no existe</h3>
+        <p>Una solución hecha a la medida de cómo trabaja tu empresa. Nos cuentas el problema y definimos juntos qué construir.</p>
+        <a href="#contacto" data-necesidad="Solución a la medida">Quiero algo a la medida</a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="proyectos" id="proyectos" aria-labelledby="t-proyectos">
+    <header><h2 id="t-proyectos">Proyectos que ya están en línea</h2><p>Entra a cada uno y recórrelo: es la mejor forma de conocernos.</p></header>
+
+    <article class="proyecto feccb">
+      <div class="ficha">
+        <h3>Fondo de Empleados CCB</h3>
+        <p>El portal donde los asociados consultan ahorro, créditos y convenios, y hacen sus solicitudes en línea.</p>
+        <ul><li>Afiliación, crédito y auxilios en línea</li><li>Noticias y documentos del fondo</li><li>Vitrina de emprendimientos de asociados</li></ul>
+        <a class="boton claro" href="https://www.fondoempleadosccb.com" target="_blank" rel="noopener">Visitar el sitio <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+      </div>
+      <div class="muestra">
+        <img class="pc" src="assets/proyectos/feccb.jpg" width="1280" height="808" loading="lazy" alt="Página de inicio del Fondo de Empleados CCB, en verde, con el título Bienestar que nos une">
+        <img class="movil" src="assets/proyectos/feccb-movil.jpg" width="390" height="844" loading="lazy" alt="El mismo sitio en un celular">
+      </div>
+    </article>
+
+    <article class="proyecto rnusa">
+      <div class="ficha">
+        <h3>RN USA · Certiva</h3>
+        <p>Plataforma de simulacros para enfermeras y enfermeros que preparan su examen de homologación.</p>
+        <ul><li>Banco de más de 4.600 preguntas</li><li>Simulacros cronometrados y panel de progreso</li><li>Cuentas, planes y pagos, en español e inglés</li></ul>
+        <a class="boton claro" href="https://rncertiva.com" target="_blank" rel="noopener">Visitar el sitio <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+      </div>
+      <div class="muestra">
+        <img class="pc" src="assets/proyectos/rnusa.jpg" width="1280" height="808" loading="lazy" alt="Página de inicio de RN USA, azul y amarilla, con un ejemplo de pregunta de examen">
+        <img class="movil" src="assets/proyectos/rnusa-movil.jpg" width="390" height="844" loading="lazy" alt="El mismo sitio en un celular">
+      </div>
+    </article>
+
+    <article class="proyecto conservar">
+      <div class="ficha">
+        <h3>Conservar Nuestro Entorno</h3>
+        <p>El sitio de una asociación rural que cuida Los Farallones de Cali y trabaja con su comunidad.</p>
+        <ul><li>Reforestación y biodiversidad</li><li>Mujeres, comunidad y educación ambiental</li><li>Memoria de su participación en la COP16</li></ul>
+        <a class="boton claro" href="https://conservarnuestroentorno.org" target="_blank" rel="noopener">Visitar el sitio <svg aria-hidden="true"><use href="#flecha"/></svg></a>
+      </div>
+      <div class="muestra">
+        <img class="pc" src="assets/proyectos/conservar.jpg" width="1280" height="808" loading="lazy" alt="Página de inicio de la Asociación Conservar Nuestro Entorno, con una foto de su comunidad">
+      </div>
+    </article>
+  </section>
+
+  <section class="proceso" id="proceso">
+    <h2>De la idea al sitio en línea, pieza por pieza</h2>
+    <ol>
+      <li><div data-piezas="1"></div><h3>Conversamos</h3><p>Entendemos tu empresa, tus clientes y qué debe lograr el proyecto.</p></li>
+      <li><div data-piezas="3"></div><h3>Diseñamos</h3><p>Ves cómo va a quedar antes de que escribamos el código.</p></li>
+      <li><div data-piezas="6"></div><h3>Desarrollamos</h3><p>Construimos y probamos en computador y en celular.</p></li>
+      <li><div data-piezas="8"></div><h3>Publicamos</h3><p>Lo ponemos en línea y te mostramos cómo sacarle provecho.</p></li>
+    </ol>
+  </section>
+
+  <section class="contacto" id="contacto">
+    <div class="contacto-intro">
+      <h2>Cuéntanos qué pieza te falta</h2>
+      <p>Mientras llenas el formulario, el cubo se va armando.</p>
+      <div class="escena" data-stage="contacto"><svg aria-hidden="true"><use href="#logo"/></svg></div>
+    </div>
+    <form id="form" novalidate>
+      <div class="par">
+        <label for="nombre">Tu nombre<input id="nombre" name="nombre" autocomplete="name" required aria-describedby="estado"></label>
+        <label for="empresa">Empresa (opcional)<input id="empresa" name="empresa" autocomplete="organization"></label>
+      </div>
+      <label for="email">Tu correo<input id="email" name="email" type="email" autocomplete="email" required aria-describedby="estado"></label>
+      <fieldset>
+        <legend>¿Qué necesitas?</legend>
+        <label><input type="radio" name="necesidad" value="Página web"><span>Página web</span></label>
+        <label><input type="radio" name="necesidad" value="Plataforma en línea"><span>Plataforma en línea</span></label>
+        <label><input type="radio" name="necesidad" value="Trámites en línea"><span>Trámites en línea</span></label>
+        <label><input type="radio" name="necesidad" value="Solución a la medida"><span>Solución a la medida</span></label>
+      </fieldset>
+      <label for="mensaje">Tu proyecto<textarea id="mensaje" name="mensaje" rows="5" required aria-describedby="estado"></textarea></label>
+      <input type="checkbox" name="botcheck" tabindex="-1" aria-hidden="true" style="display:none">
+      <div class="acciones">
+        <button class="boton" id="por-whatsapp" type="submit" hidden>Enviar por WhatsApp</button>
+        <button class="boton linea" id="por-correo" type="submit">Enviar por correo</button>
+      </div>
+      <p id="estado" role="status"></p>
+      <p class="nota">El mensaje sale desde tu propio correo. Esta página no guarda tus datos.</p>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <a class="marca" href="#inicio" aria-label="DevNexo, volver al inicio"><svg aria-hidden="true"><use href="#logo"/></svg><span>DEVNEXO</span></a>
+  <div id="directo"></div>
+  <p>© <span id="anio">2026</span> DevNexo. Desarrollo web y soluciones para empresas.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/cubo.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# Sitio estático: no hay paso de compilación.
+[build]
+  publish = "."
